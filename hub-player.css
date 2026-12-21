@@ -1,0 +1,8 @@
+:root { color-scheme:dark; background:#10191f; font:600 15px system-ui,sans-serif; -webkit-tap-highlight-color:transparent; }
+html,body { margin:0;padding:0;width:100%;height:100%;overflow:hidden;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none; }
+#player { position:fixed;inset:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px);overflow:hidden;background:#10191f;touch-action:none; }
+#game { position:absolute;top:50%;left:50%;display:block;border:0;width:var(--game-width,100%);height:var(--game-height,100%);transform:translate(-50%,-50%) rotate(var(--rotation,0deg)) scale(var(--sx,1),var(--sy,1));transform-origin:center;touch-action:none;background:#10191f; }
+#loading { position:absolute;inset:0;display:grid;place-content:center;gap:12px;text-align:center;color:#eef8ff;background:#10191f;z-index:5;padding:20px; }
+#loading[hidden],#retry[hidden] { display:none; }
+#game-status { margin:0; }
+#retry { border:0;border-radius:10px;background:#b8e99e;color:#193324;font:inherit;padding:12px 25px;min-height:44px;touch-action:manipulation; }
